@@ -1,0 +1,58 @@
+{
+  "project_id": "",
+  "stage": "intake",
+  "revision": 1,
+  "inputs": {
+    "topic": null,
+    "script": null,
+    "voiceover": null,
+    "references": [],
+    "creative_brief": null
+  },
+  "format": {
+    "duration_seconds": null,
+    "width": null,
+    "height": null,
+    "fps": null
+  },
+  "style": {
+    "mode": null,
+    "instructions": null,
+    "delegated": [],
+    "profile_id": null,
+    "profile_path": null,
+    "overrides": []
+  },
+  "dependencies": [],
+  "assets_registry": null,
+  "shot_plan": null,
+  "transcript": null,
+  "preview": null,
+  "approval": null,
+  "final": null,
+  "qa": null,
+  "blockers": [],
+  "qa_gates": {
+    "G0": {
+      "status": "pending",
+      "evidence": []
+    },
+    "G1": {
+      "status": "pending",
+      "evidence": []
+    },
+    "G2": {
+      "status": "pending",
+      "evidence": []
+    },
+    "G3": {
+      "status": "pending",
+      "evidence": []
+    },
+    "G4": {
+      "status": "pending",
+      "evidence": []
+    }
+  },
+  "approval_inputs": []
+}

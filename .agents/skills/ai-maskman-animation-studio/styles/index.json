@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Ricks Clips",
+    "path": "styles/01-ricks-clips.md",
+    "status": "reference-defined"
+  },
+  {
+    "id": 2,
+    "name": "Vox",
+    "path": "styles/02-vox.md",
+    "status": "reference-defined"
+  },
+  {
+    "id": 3,
+    "name": "Engineered Within",
+    "path": "styles/03-engineered-within.md",
+    "status": "reference-defined"
+  },
+  {
+    "id": 4,
+    "name": "Roblox",
+    "path": "styles/04-roblox.md",
+    "status": "reference-defined"
+  },
+  {
+    "id": 5,
+    "name": "Zack D. Films",
+    "path": "styles/05-zack-d-films.md",
+    "status": "reference-defined"
+  },
+  {
+    "id": 6,
+    "name": "Fern",
+    "path": "styles/06-fern.md",
+    "status": "reference-defined"
+  },
+  {
+    "id": 7,
+    "name": "MetaBallStudios",
+    "path": "styles/07-metaballstudios.md",
+    "status": "reference-defined"
+  },
+  {
+    "id": 8,
+    "name": "Kurzgesagt",
+    "path": "styles/08-kurzgesagt.md",
+    "status": "reference-defined"
+  },
+  {
+    "id": 9,
+    "name": "3D Claymation",
+    "path": "styles/09-3d-claymation.md",
+    "status": "retained"
+  },
+  {
+    "id": 10,
+    "name": "Cinematic 3D Cartoon",
+    "path": "styles/10-cinematic-3d-cartoon.md",
+    "status": "retained"
+  },
+  {
+    "id": 11,
+    "name": "Zelva",
+    "path": "styles/11-zelva.md",
+    "status": "reference-defined"
+  }
+]
