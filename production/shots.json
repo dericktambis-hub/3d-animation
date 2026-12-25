@@ -1,0 +1,162 @@
+{
+  "project_name": "How One Neighbor Solved a Gridlocked Street in 60 Seconds",
+  "duration_seconds": 60.0294,
+  "fps": 30,
+  "total_frames": 1801,
+  "representative_preview": {
+    "start_seconds": 29.4,
+    "end_seconds": 39.4,
+    "duration_seconds": 10.0,
+    "rationale": "Covers the hero problem-solving action sequence: Leo walking with props, tying back the 3D sidewalk bush with rope, kneeling to draw the new chalk stop line, and shifting traffic cones—testing character walk/arm articulation, prop contact, 2D-in-3D depth occlusion, camera tracking, and synchronized SFX/BGM/VO."
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "start_seconds": 0.0,
+      "end_seconds": 8.6,
+      "narration": "Every morning at eight, Maple Street froze into a solid wall of honking cars, until one guy solved the whole jam in under a minute.",
+      "narrative_purpose": "Hook: establish the chaotic morning gridlock and tease the 60-second fix.",
+      "scene_id": "maple_street_intersection",
+      "character_ids": ["char_leo", "char_driver_blue", "char_driver_van", "char_barista"],
+      "asset_ids": ["veh_blue_sedan", "veh_delivery_van", "veh_green_hatch", "veh_yellow_taxi", "veh_red_coupe", "env_bakery", "env_townhouses", "env_traffic_light"],
+      "blocking": "Four lanes of 3D cars bumper-to-bumper at the corner; Leo stands calmly near the bakery curb watching.",
+      "action_beats": [
+        {"time": 0.4, "action": "Cars bounce lightly with comic horn bursts"},
+        {"time": 2.8, "action": "Drivers wave hands inside transparent windshields"},
+        {"time": 5.2, "action": "Camera sweeps down toward Leo looking knowingly at the corner"}
+      ],
+      "camera": {"type": "aerial_to_street_sweep", "start_pos": [18, 22, 24], "end_pos": [6.5, 5.2, 11.5], "look_at": [0, 1.4, 0], "fov": 42},
+      "lighting": "Bright crisp 8 AM morning sunlight with long warm directional shadows",
+      "transitions": "Smooth camera cut to traffic signal",
+      "audio_cues": ["vo", "soft_morning_bgm", "car_horn_pops", "city_ambience"],
+      "implementation": "Three.js 3D intersection + world-space 2D character sprites"
+    },
+    {
+      "id": "shot_02",
+      "start_seconds": 8.6,
+      "end_seconds": 17.2,
+      "narration": "Drivers blamed the traffic light. The city blamed rush hour. But Leo, sitting outside the corner bakery with his coffee, spotted the real clue.",
+      "narrative_purpose": "Contrast everyone's wrong assumptions with Leo's observant detective moment.",
+      "scene_id": "maple_street_intersection",
+      "character_ids": ["char_leo", "char_driver_blue", "char_barista"],
+      "asset_ids": ["env_traffic_light", "env_bakery", "prop_cafe_table", "prop_coffee_mug", "veh_blue_sedan"],
+      "blocking": "Starts on traffic light & frustrated driver, tracks left onto the sunny bakery patio where Leo sits with coffee.",
+      "action_beats": [
+        {"time": 8.8, "action": "Traffic light holds red then flicks green with no movement"},
+        {"time": 12.6, "action": "Camera settles on Leo sipping coffee at outdoor bistro table"},
+        {"time": 15.7, "action": "Leo's eyes widen, brows lift, head turns sharply toward the corner bush"}
+      ],
+      "camera": {"type": "lateral_tracking_to_medium", "start_pos": [-2.5, 3.8, 9.5], "end_pos": [-4.8, 2.3, 6.4], "look_at": [-5.2, 1.4, 2.2], "fov": 38},
+      "lighting": "Warm dappled sunlight under striped café awning",
+      "transitions": "Direct cut to blind corner sightline POV",
+      "audio_cues": ["vo", "soft_morning_bgm", "cup_clink", "aha_chime"],
+      "implementation": "Three.js tracking camera + animated facial swap on Leo"
+    },
+    {
+      "id": "shot_03",
+      "start_seconds": 17.2,
+      "end_seconds": 29.4,
+      "narration": "That giant sidewalk bush blocked the turn view, so every car crept past the white line just to peek. Once one car stuck its nose out, the delivery van couldn't swing wide, locking all four lanes.",
+      "narrative_purpose": "Visual explanation of the spatial bottleneck caused by the overgrown bush.",
+      "scene_id": "maple_street_intersection",
+      "character_ids": ["char_driver_blue", "char_driver_van", "char_leo"],
+      "asset_ids": ["env_hero_bush", "veh_blue_sedan", "veh_delivery_van", "env_crosswalk"],
+      "blocking": "Blue sedan creeps past white stop line into the turn zone; driver leans forward squinting past the huge bush; delivery van stops short mid-turn.",
+      "action_beats": [
+        {"time": 17.5, "action": "Camera frames overgrown sidewalk bush occluding sightline"},
+        {"time": 20.5, "action": "Blue sedan creeps forward past white line; driver leans out window"},
+        {"time": 24.5, "action": "Delivery van noses into turn, brakes hard, blocked by sedan bumper"},
+        {"time": 27.5, "action": "Quick rise to 3/4 overhead showing all 4 lanes deadlocked"}
+      ],
+      "camera": {"type": "low_corner_to_overhead_rise", "start_pos": [-1.8, 1.7, 5.2], "end_pos": [3.5, 11.5, 11.0], "look_at": [0.5, 0.9, -0.5], "fov": 42},
+      "lighting": "Strong directional shadows emphasizing bush silhouette and car nose overlap",
+      "transitions": "Cut to sidewalk action as Leo grabs his tools",
+      "audio_cues": ["vo", "curious_pizzicato_bgm", "engine_creep", "brake_squeak"],
+      "implementation": "Three.js vehicle interpolation + depth occlusion behind 3D bush"
+    },
+    {
+      "id": "shot_04",
+      "start_seconds": 29.4,
+      "end_seconds": 36.3,
+      "narration": "Instead of complaining, Leo grabbed a rope, two stray traffic cones, and sidewalk chalk. He tied back the low branches,",
+      "narrative_purpose": "Hero problem-solving Part 1: Leo takes action with everyday props and clears the blind spot.",
+      "scene_id": "maple_street_intersection",
+      "character_ids": ["char_leo", "char_barista", "char_driver_blue"],
+      "asset_ids": ["prop_rope", "prop_cones", "prop_chalk", "env_hero_bush", "env_bakery"],
+      "blocking": "Leo briskly walks from bakery curb carrying orange cones, chalk, and rope; sets cones down beside curb; wraps rope around overhanging bush branches and pulls them tightly back.",
+      "action_beats": [
+        {"time": 29.8, "action": "Leo walks energetically along sidewalk in 3/4 profile with cones & rope"},
+        {"time": 32.3, "action": "Sets down two orange traffic cones near curb corner"},
+        {"time": 34.8, "action": "Reaches up, loops rope around low bush branches, and cinches them back cleanly"}
+      ],
+      "camera": {"type": "street_level_follow", "start_pos": [-4.2, 2.2, 6.8], "end_pos": [-1.6, 2.0, 5.4], "look_at": [-2.2, 1.3, 1.2], "fov": 40},
+      "lighting": "Clear morning sun opening onto the sidewalk as bush branches pull back",
+      "transitions": "Continuous pan down toward pavement for chalk line",
+      "audio_cues": ["vo", "upbeat_solve_bgm", "footsteps", "cone_clack", "bush_rustle_cinch"],
+      "implementation": "Articulated walk cycle + pose swaps + dynamic bush cluster transform"
+    },
+    {
+      "id": "shot_05",
+      "start_seconds": 36.3,
+      "end_seconds": 41.5,
+      "narration": "drew a bright stop line six feet earlier, and shifted the cones to widen the turn pocket.",
+      "narrative_purpose": "Hero problem-solving Part 2: visual geometry fix on the road surface and curb.",
+      "scene_id": "maple_street_intersection",
+      "character_ids": ["char_leo", "char_driver_blue"],
+      "asset_ids": ["prop_chalk", "prop_chalk_line", "prop_cones", "env_crosswalk"],
+      "blocking": "Leo kneels by the road edge, sweeps chalk across the asphalt to draw a bright stop line 6 feet back, then stands and places the two orange cones along the widened corner arc.",
+      "action_beats": [
+        {"time": 36.6, "action": "Leo kneels and draws glowing white-yellow chalk line across lane"},
+        {"time": 39.1, "action": "Stands and shifts both orange cones into a smooth corner arc"},
+        {"time": 40.6, "action": "Steps back onto sidewalk, dusting hands with satisfied nod"}
+      ],
+      "camera": {"type": "low_angle_tilt_and_widen", "start_pos": [-1.0, 1.2, 4.8], "end_pos": [1.8, 3.6, 7.6], "look_at": [-0.8, 0.7, 0.5], "fov": 42},
+      "lighting": "Crisp sunlight highlighting fresh chalk line and reflective cone stripes",
+      "transitions": "Cut to traffic light and waiting cars",
+      "audio_cues": ["vo", "upbeat_solve_bgm", "chalk_scrape", "cone_thud"],
+      "implementation": "Animated chalk-line mesh reveal + cone placement"
+    },
+    {
+      "id": "shot_06",
+      "start_seconds": 41.5,
+      "end_seconds": 51.6,
+      "narration": "Next green light? Everyone held their breath. The blue sedan stopped at the new chalk line, saw the corner clearly, and the delivery van glided right past with a foot to spare.",
+      "narrative_purpose": "Test and payoff moment: the geometric fix works cleanly on the very next cycle.",
+      "scene_id": "maple_street_intersection",
+      "character_ids": ["char_leo", "char_driver_blue", "char_driver_van", "char_barista"],
+      "asset_ids": ["env_traffic_light", "veh_blue_sedan", "veh_delivery_van", "prop_chalk_line", "prop_cones", "env_hero_bush"],
+      "blocking": "Traffic light flips to bright green; blue sedan smoothly brakes right behind the new chalk line; driver looks right with unobstructed view past tied-back bush; delivery van curves gracefully around the cones and clears the sedan.",
+      "action_beats": [
+        {"time": 41.7, "action": "Traffic light switches to glowing green; Leo leans forward watching"},
+        {"time": 44.6, "action": "Blue sedan stops cleanly behind new chalk line; driver smiles"},
+        {"time": 48.2, "action": "Delivery van glides smoothly around widened turn pocket past sedan"}
+      ],
+      "camera": {"type": "signal_cut_to_corner_hero_arc", "start_pos": [2.2, 3.4, 7.8], "end_pos": [4.8, 4.2, 6.2], "look_at": [0.2, 1.1, 0.0], "fov": 40},
+      "lighting": "Bright sunlit intersection with clean rim highlights on van and sedan",
+      "transitions": "Smooth crane pull-back into wide flowing intersection",
+      "audio_cues": ["vo", "uplifting_payoff_bgm", "signal_click", "smooth_van_whoosh"],
+      "implementation": "Spline vehicle trajectories + driver expression swaps"
+    },
+    {
+      "id": "shot_07",
+      "start_seconds": 51.6,
+      "end_seconds": 60.0294,
+      "narration": "Within seconds, the gridlock vanished. Sometimes a giant problem doesn't need a new road, just a better look at what's blocking the view.",
+      "narrative_purpose": "Resolution: smooth flowing neighborhood traffic, smiling community, and final takeaway.",
+      "scene_id": "maple_street_intersection",
+      "character_ids": ["char_leo", "char_driver_blue", "char_driver_van", "char_barista", "char_pedestrian_1", "char_pedestrian_2"],
+      "asset_ids": ["veh_blue_sedan", "veh_delivery_van", "veh_green_hatch", "veh_yellow_taxi", "veh_red_coupe", "veh_scooter", "prop_cafe_table", "prop_coffee_mug"],
+      "blocking": "All four lanes move cleanly in alternating flow; pedestrians stroll across crosswalk; Leo leans back at his café table raising his coffee cup with a wink/smile as camera rises.",
+      "action_beats": [
+        {"time": 51.9, "action": "Cars flow freely through intersection; drivers wave"},
+        {"time": 54.5, "action": "Leo sits back at café table, raises coffee mug toward camera"},
+        {"time": 57.5, "action": "Camera cranes upward into vibrant wide Maple Street panorama"}
+      ],
+      "camera": {"type": "hero_cafe_to_crane_out", "start_pos": [-4.2, 2.2, 6.5], "end_pos": [12.0, 14.5, 18.0], "look_at": [-1.2, 1.3, 0.5], "fov": 42},
+      "lighting": "Golden-morning warmth across thriving Maple Street",
+      "transitions": "Hold cleanly to final frame at 60.03s",
+      "audio_cues": ["vo", "warm_resolve_bgm", "happy_chime"],
+      "implementation": "Multi-vehicle continuous loop + rising orbital crane"
+    }
+  ]
+}

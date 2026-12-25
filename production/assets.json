@@ -1,0 +1,78 @@
+{
+  "style_profile": "01-ricks-clips",
+  "renderer": "Three.js + Procedural Layered 2D Canvas Character Rigs + Playwright Chromium WebGL + FFmpeg",
+  "characters": [
+    {
+      "id": "char_leo",
+      "name": "Leo",
+      "role": "Observant problem-solving neighbor",
+      "appearance": "Oversized round off-white head (#FFF4E2), thick crisp black ink outline, messy swept dark-brown hair, teal jacket over white tee, dark charcoal pants, white sneakers",
+      "views": ["front", "three_quarter", "profile", "rear"],
+      "expressions": ["calm", "thinking", "aha", "focused", "smile"],
+      "source": "Original procedural rig (src/characters.js)"
+    },
+    {
+      "id": "char_driver_blue",
+      "name": "Blue Sedan Driver",
+      "role": "Frustrated-then-relieved commuter",
+      "appearance": "Oversized round off-white head, black outline, red baseball cap, yellow striped shirt",
+      "views": ["front", "three_quarter", "profile"],
+      "expressions": ["annoyed", "squint", "relieved"],
+      "source": "Original procedural rig (src/characters.js)"
+    },
+    {
+      "id": "char_driver_van",
+      "name": "Delivery Van Driver",
+      "role": "Maple Fresh delivery driver",
+      "appearance": "Oversized round off-white head, black outline, orange polo, navy visor",
+      "views": ["front", "three_quarter", "profile"],
+      "expressions": ["frustrated", "surprised", "happy"],
+      "source": "Original procedural rig (src/characters.js)"
+    },
+    {
+      "id": "char_barista",
+      "name": "Bakery Barista",
+      "role": "Corner bakery bystander",
+      "appearance": "Oversized round off-white head, black outline, dark bun hair, sage green apron over cream shirt",
+      "views": ["front", "three_quarter"],
+      "expressions": ["curious", "amazed", "cheer"],
+      "source": "Original procedural rig (src/characters.js)"
+    },
+    {
+      "id": "char_pedestrian_1",
+      "name": "Pedestrian 1",
+      "role": "Sidewalk walker",
+      "appearance": "Oversized round off-white head, black outline, coral sweater, backpack",
+      "views": ["profile", "three_quarter"],
+      "expressions": ["calm", "smile"],
+      "source": "Original procedural rig (src/characters.js)"
+    },
+    {
+      "id": "char_pedestrian_2",
+      "name": "Pedestrian 2",
+      "role": "Sidewalk walker",
+      "appearance": "Oversized round off-white head, black outline, denim jacket, beanie",
+      "views": ["profile", "three_quarter"],
+      "expressions": ["calm", "smile"],
+      "source": "Original procedural rig (src/characters.js)"
+    }
+  ],
+  "environments_and_props": [
+    {"id": "env_bakery", "type": "3D architecture", "details": "Corner brick Maple Bakery & Café with striped awning, transparent storefront window, interior counter & pastry rack, upstairs apartments with shutters and flower boxes"},
+    {"id": "env_townhouses", "type": "3D architecture", "details": "Colorful neighboring storefronts and townhouses across Maple Street"},
+    {"id": "env_crosswalk", "type": "3D street & sidewalks", "details": "Textured asphalt lanes, curbs, painted crosswalks, white stop line, storm drains"},
+    {"id": "env_traffic_light", "type": "3D animated street prop", "details": "Cantilever traffic signal pole with glowing red/amber/green lenses"},
+    {"id": "env_hero_bush", "type": "3D articulated foliage", "details": "Overgrown corner sidewalk bush in stone planter with articulated branch clusters that cinch back when tied"},
+    {"id": "prop_cafe_table", "type": "3D furniture", "details": "Round wooden bistro table & chairs on bakery patio"},
+    {"id": "prop_coffee_mug", "type": "3D prop", "details": "Ceramic mug with animated steam wisps"},
+    {"id": "prop_cones", "type": "3D hero props", "details": "Two orange traffic cones with white reflective collars"},
+    {"id": "prop_rope", "type": "3D hero prop", "details": "Braided rope wrapping low bush branches back to planter post"},
+    {"id": "prop_chalk", "type": "3D hero prop", "details": "Sidewalk chalk stick and animated bright chalk stop line"},
+    {"id": "veh_blue_sedan", "type": "3D vehicle", "details": "Detailed blue sedan with cabin interior, windshield glass, wheels, headlights/taillights"},
+    {"id": "veh_delivery_van", "type": "3D vehicle", "details": "White & orange Maple Fresh box van with cabin interior, side graphics, wheels"},
+    {"id": "veh_green_hatch", "type": "3D vehicle", "details": "Compact mint-green hatchback"},
+    {"id": "veh_yellow_taxi", "type": "3D vehicle", "details": "Classic yellow city taxi with roof sign"},
+    {"id": "veh_red_coupe", "type": "3D vehicle", "details": "Bright red coupe"},
+    {"id": "veh_scooter", "type": "3D vehicle", "details": "Teal delivery scooter"}
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "project_id": "3d-animation-maple-street",
+  "project_name": "How One Neighbor Solved a Gridlocked Street in 60 Seconds",
+  "stage": "final_ready",
+  "revision": 1,
+  "inputs": {
+    "topic": "How One Neighbor Solved a Gridlocked Street in 60 Seconds",
+    "script": "production/script-approved.md",
+    "voiceover": "project/inputs/audio/ElevenLabs_2026-12-23T09_40_18_Mike - 2D & 3D POV_Storytime _pvc_s50_sim75_v4.mp3",
+    "references": [],
+    "creative_brief": "Ricks Clips-inspired 2D expressive cartoon characters (oversized rounded heads, clean black outlines, simplified facial features, natural body movements) inside rich, colorful, fully developed 3D environments with detailed architecture, realistic spatial layouts, textured objects, vehicles, furniture, vegetation, contextual props, natural lighting, shadows, and spatial depth."
+  },
+  "format": {
+    "duration_seconds": 60.0294,
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect_ratio": "9:16"
+  },
+  "style": {
+    "mode": "reference_profile",
+    "instructions": "Expressive 2D cartoon characters in rich colorful 3D environments with natural lighting, environmental shadows, and strong spatial depth.",
+    "delegated": [
+      "Color palette and lighting details",
+      "Shot composition and camera transitions",
+      "Procedural BGM and SFX mixing"
+    ],
+    "profile_id": "01-ricks-clips",
+    "profile_path": ".agents/skills/ai-maskman-animation-studio/styles/01-ricks-clips.md",
+    "overrides": [
+      "9:16 vertical format (1080x1920 @ 30fps)",
+      "Problem-solving neighborhood story"
+    ]
+  },
+  "dependencies": [
+    {
+      "name": "ffmpeg",
+      "version": "6.1.1-3ubuntu5",
+      "license": "GPL/LGPL"
+    },
+    {
+      "name": "three",
+      "version": "npm latest installed in package.json",
+      "license": "MIT"
+    },
+    {
+      "name": "playwright",
+      "version": "npm latest + chromium-1260",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "faster-whisper",
+      "version": "installed for local word alignment",
+      "license": "MIT"
+    }
+  ],
+  "assets_registry": "production/assets.json",
+  "shot_plan": "production/shots.json",
+  "transcript": "production/transcript.json",
+  "preview": {
+    "path": "/home/antigravity/dericktambis-hub/3d-animation/production/previews/preview_29.4_39.4_v1.mp4",
+    "sha256": "bdc8d865f9055e7bede9b91034800c3d5cc12c95838cc5d32d57484bce590210",
+    "project_fingerprint": "5531ea82e9087fe07b705c1c5cfed4cb77b2288c9ceba738ae3980747f35a9d3"
+  },
+  "approval": {
+    "sha256": "bdc8d865f9055e7bede9b91034800c3d5cc12c95838cc5d32d57484bce590210",
+    "project_fingerprint": "5531ea82e9087fe07b705c1c5cfed4cb77b2288c9ceba738ae3980747f35a9d3",
+    "evidence": "approve",
+    "recorded_at": "2026-12-25T04:09:20.214376+00:00"
+  },
+  "final": {
+    "path": "/home/antigravity/dericktambis-hub/3d-animation/production/final/maple_street_ricks_clips_final.mp4",
+    "size_bytes": 30784909,
+    "sha256": "4d867071458b83c99c18274003df929fa07b7ee71c07590e1275b63cb5d459c1",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_seconds": 60.029,
+    "codec_video": "h264",
+    "codec_audio": "aac"
+  },
+  "qa": "production/qa/qa-report.md",
+  "blockers": [],
+  "qa_gates": {
+    "G0": {
+      "status": "PASS",
+      "evidence": [
+        "production/transcript.json",
+        "production/shots.json",
+        "production/assets.json"
+      ]
+    },
+    "G1": {
+      "status": "PASS",
+      "evidence": [
+        "production/qa/g1_v2/g1_01_aerial_jam.png",
+        "production/qa/g1_v2/g1_02_cafe_leo.png",
+        "production/qa/g1_v2/g1_03_bush_clue.png",
+        "production/qa/g1_v2/g1_04_leo_tie.png",
+        "production/qa/g1_v2/g1_05_van_glide.png"
+      ]
+    },
+    "G2": {
+      "status": "PASS",
+      "evidence": [
+        "production/qa/g2_v2/g2_01_t31.0.png",
+        "production/qa/g2_v2/g2_06_t37.0.png"
+      ]
+    },
+    "G3": {
+      "status": "PASS",
+      "evidence": [
+        "production/previews/preview_29.4_39.4_v1.mp4",
+        "production/qa/prev_01_start.png",
+        "production/qa/prev_02_tie.png",
+        "production/qa/prev_03_chalk.png"
+      ]
+    },
+    "G4": {
+      "status": "PASS",
+      "evidence": [
+        "production/final/maple_street_ricks_clips_final.mp4",
+        "production/qa/final/f01_t03_aerial.png",
+        "production/qa/final/f02_t15_leo_cafe.png",
+        "production/qa/final/f03_t26_deadlock.png",
+        "production/qa/final/f04_t49_van_glide.png",
+        "production/qa/final/f05_t58_finale.png"
+      ]
+    }
+  },
+  "approval_inputs": [
+    "script-approved.md",
+    "../project/inputs/audio/ElevenLabs_2026-12-23T09_40_18_Mike - 2D & 3D POV_Storytime _pvc_s50_sim75_v4.mp3",
+    "../.agents/skills/ai-maskman-animation-studio/styles/01-ricks-clips.md",
+    "shots.json",
+    "assets.json",
+    "transcript.json",
+    "source/src/textures.js",
+    "source/src/characters.js",
+    "source/src/world.js",
+    "source/src/timeline.js",
+    "source/index.html"
+  ]
+}

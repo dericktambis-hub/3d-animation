@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Maple Street — Ricks Clips 3D Animation</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+    #stage { position: relative; width: 1080px; height: 1920px; }
+    canvas { position: absolute; top: 0; left: 0; width: 1080px; height: 1920px; display: block; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/node_modules/three/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="stage">
+    <canvas id="gl" width="1080" height="1920"></canvas>
+    <canvas id="captions" width="1080" height="1920"></canvas>
+  </div>
+  <script type="module">
+    import * as THREE from 'three';
+    import { buildWorld } from './src/world.js';
+    import { createTimelineController } from './src/timeline.js';
+
+    const glCanvas = document.getElementById('gl');
+    const captionCanvas = document.getElementById('captions');
+
+    const renderer = new THREE.WebGLRenderer({
+      canvas: glCanvas,
+      antialias: true,
+      preserveDrawingBuffer: true
+    });
+    renderer.setSize(1080, 1920, false);
+    renderer.setPixelRatio(1);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.08;
+
+    const scene = new THREE.Scene();
+    const camera = new THREE.PerspectiveCamera(40, 1080 / 1920, 0.1, 200);
+
+    const world = buildWorld(scene);
+    const controller = createTimelineController(scene, camera, world, captionCanvas);
+
+    window.renderAt = function(t) {
+      controller.renderAt(t);
+      renderer.render(scene, camera);
+      return true;
+    };
+
+    // Initial render at t=0
+    window.renderAt(0);
+    window.__SCENE_READY__ = true;
+  </script>
+</body>
+</html>

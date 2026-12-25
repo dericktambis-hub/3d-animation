@@ -5,3 +5,9 @@ node_modules/
 .venv/
 *.tmp
 *.log
+production/final/chunks/
+production/final/frames_full/
+production/previews/frames_v1/
+production/qa/*.wav
+production/final/*.mp4
+production/previews/*.mp4

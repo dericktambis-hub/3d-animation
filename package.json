@@ -1,0 +1,23 @@
+{
+  "name": "3d-animation",
+  "version": "1.0.0",
+  "description": "3D animation project powered by AI Maskman All-in-One Animation Studio (V3 Beta)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dericktambis-hub/3d-animation.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dericktambis-hub/3d-animation/issues"
+  },
+  "homepage": "https://github.com/dericktambis-hub/3d-animation#readme",
+  "dependencies": {
+    "playwright": "^1.66.1",
+    "three": "^0.188.0"
+  }
+}
